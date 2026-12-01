@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TheResourceHarvester-Index</title>
+  <style>
+    /* 1. This registers the file and assigns it a nickname */
+    @font-face {
+      font-family: VCR_OSD_MONO;
+      src: url("VCR_OSD_MONO_1.001.TTF");
+    }
+    
+    /* 2. This applies the registered font specifically to ALL h1 tags */
+    h1 {
+      font-family: VCR_OSD_MONO, monospace;
+      color: white; /* Added this so your text is white against the black background! */
+    }
+    p {
+      font-family: VCR_OSD_MONO,monospace;
+      font-size: 1.25rem;
+      color: white;
+    }
+    a {
+      color:lightblue;
+      font-family: VCR_OSD_MONO,monospace;
+      font-size: 1.25rem;
+    }
+    h2 {
+      color:white;
+      font-family:VCR_OSD_MONO,monospace;
+      font-size:1rem;
+    }
+    a:hover {
+  color: #bf55ec; /* Changes to neon purple on hover! */
+  text-decoration: underline; /* Adds an accent underline */
+}
+  button {
+    font-family:VCR_OSD_MONO;
+    font-size:2rem;
+    color: white;
+    background-color: rgb(75,75,75);
+  }
+  </style> <!-- FIX 1: Properly closed the style block -->
+</head>
+<body style="background-color: black;"> <!-- FIX 2: Corrected inline CSS background style -->
+  <div>
+  <center>
+  <img src="TheresourceHarvester.gif">
+  </center>
+  </div>
+  <div>
+  <center>
+  <h1>Welcome to my corny site!</h1>
+  </center>
+  <center>
+  <p>Not sure what you're here for, other than you accidentally clicked the link in my bio.</p>
+  </center>
+  <center>
+    <p>I make various things, but i end up not showing 99% of them to the general public LMAO</p>
+    <a href="https://theresourceharvester.newgrounds.com">My Newgrounds</a>
+  </center>
+  <center>
+     <a href="https://community.lambdageneration.com/user/the-resource-harvester">My LAMBDA GENERATION</a>
+    <p>With that said, there's basically nothing more to share, most of the music i actually like is on my NG.</p>
+    <a href="games.html">See newsletters</a>
+    <!-- Teleportuje uživatele přímo k sekci s ID 'devlog' -->
+<p><button onclick="document.getElementById('DEVLOG').scrollIntoView({behavior: 'smooth'})">Go to devlog</button></p>
+    <p>One more thing to add is, i'll probably have a game on here sometime, i've made a... "Studio" with my 2 friends.</p>
+  </center>
+  </div>
+  <div>
+    <center>
+    <h2>I have no game to show yet :(</h2>
+    </center>
+  </div>
+  <div id="DEVLOG">
+    <center>
+      <h1>DEVLOG</h1>
+    </center>
+    <div>
+    <center>
+      <h1>PROJECT:DESTINY</h1>
+      <p>Updates available in newsletter.</p>
+      <img src="devlog-1-dialog.png" style="max-width: 600px; width: 100%; height: auto;">
+
+    </center>
+    </div>
+  </div>
+  <div>
+  <!--Image and honorable mentions-->
+    <center>
+  <img src="Floppily.png" style="image-rendering: pixelated; width: 64px; height: 64px; margin-bottom: 10px;">
+  <h1>HONORABLE MENTIONS</h1>
+  <p>Dotty - Mascot, concept artist, AWESOME HUMAN BEING,Creating Pupil</p>
+  <p>Tobias - uhhh...concept art i guess... Also my friend</p>
+  <p style="font-family: VCR_OSD_MONO, monospace; color: white; margin:0;font-weight:bold;font-style:italic;">Me: Programming (Tho i searched some stuff up.)</p>
+    </center>
+  </div>
+<!-- Vnější div s Flexboxem zarovná věci vedle sebe a vycentruje je na stránce -->
+<div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin: 20px 0;">
+
+  <!-- Vnitřní prvek 1: Maskot -->
+  <img src="pupil-neutral.png" style="image-rendering: pixelated; width: 128px; height: 128px;">
+
+  <!-- Vnitřní prvek 2: Text v bublině/odstavci -->
+  <p style="font-family: VCR_OSD_MONO, monospace; color: white; margin: 0;">
+    Hey! I'm Pupil! Nice to meet you! I'm the local mascot here.
+  </p>
+</div>
+<div>
+<!--Credits-->
+  <center>
+  <p>(C) TheResourceHarvester 2026 (and Dotty)</p>
+  </center>
+</div>
+</body>
+</html>
